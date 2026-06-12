@@ -1,0 +1,6 @@
+{
+  "name": "Sawraj Pharmaceuticals",
+  "description": "Leading manufacturer and supplier of pharmaceutical capsules, tablets, syrups, and injections in Sirsa & Hisar, Haryana.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

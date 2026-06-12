@@ -1,0 +1,89 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Plus+Jakarta+Sans:ital,wght@0,300;0,400;0,500;0,600;0,700;0,800;1,300&family=JetBrains+Mono:wght@400;500;700&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --color-primary-blue: #1A6FBF;
+  --color-deep-navy: #0D2B55;
+  --color-sky-accent: #3EA8E5;
+  --color-soft-grey: #F4F7FC;
+  --color-slate-text: #2C3E50;
+  --color-silver-border: #D9E4F0;
+  --color-success-green: #27AE60;
+  --color-cta-orange: #E8760A;
+  --color-cta-orange-hover: #C96200;
+  --color-muted-teal: #0B9B8A;
+
+  --font-sans: "Inter", system-ui, -apple-system, sans-serif;
+  --font-display: "Plus Jakarta Sans", sans-serif;
+  --font-mono: "JetBrains Mono", monospace;
+}
+
+@layer base {
+  body {
+    font-family: var(--font-sans);
+    color: var(--color-slate-text);
+    background-color: #ffffff;
+    overflow-x: hidden;
+  }
+
+  /* Smooth scroll */
+  html {
+    scroll-behavior: smooth;
+  }
+
+  /* Focus visible outline */
+  *:focus-visible {
+    outline: 2px solid var(--color-primary-blue);
+    outline-offset: 2px;
+  }
+}
+
+/* Float Animation */
+@keyframes doubleFloat {
+  0%, 100% {
+    transform: translateY(0);
+  }
+  50% {
+    transform: translateY(-8px);
+  }
+}
+
+.animate-float {
+  animation: doubleFloat 4s ease-in-out infinite;
+}
+
+/* Molecular background pattern animation */
+@keyframes gentleRotate {
+  0% {
+    transform: rotate(0deg) scale(1);
+    opacity: 0.15;
+  }
+  50% {
+    transform: rotate(180deg) scale(1.05);
+    opacity: 0.25;
+  }
+  100% {
+    transform: rotate(360deg) scale(1);
+    opacity: 0.15;
+  }
+}
+
+.animate-molecular {
+  animation: gentleRotate 30s linear infinite;
+}
+
+/* Custom scrollbar */
+::-webkit-scrollbar {
+  width: 10px;
+}
+::-webkit-scrollbar-track {
+  background: var(--color-soft-grey);
+}
+::-webkit-scrollbar-thumb {
+  background: #c3d2e2;
+  border-radius: 5px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #a9bdcf;
+}
+
